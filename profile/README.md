@@ -23,4 +23,4 @@ Founded in December 2026. Research stage. The manifesto is at revision 2, of 11 
 
 ## Contact
 
-<admin@openpqa.org>. Security reports: <security@openpqa.org>, and see the [security policy](https://github.com/openpqa/.github/blob/main/SECURITY.md).
+<contact@openpqa.org>. Security reports: <security@openpqa.org>, and see the [security policy](https://github.com/openpqa/.github/blob/main/SECURITY.md).
