@@ -7,13 +7,11 @@ The argument is on the website. This organization holds what you can check.
 | Where | What is there |
 |---|---|
 | [openpqa.org](https://openpqa.org) | The manifesto, and [where every figure in it comes from](https://openpqa.org/evidence) |
-| [openpqa/openpqa.org](https://github.com/openpqa/openpqa.org) | Every file the website serves, as served, so the published page can be compared with the one you received |
 | [openpqa/evidence](https://github.com/openpqa/evidence) | The documents behind the manifesto’s statements: numbered copies, one folder per revision of the manifesto, with a signed and timestamped ledger |
 | Software and hardware | Nothing released yet. Each piece will get a repository of its own here when it can be demonstrated and reproduced by others |
 
 ## Checking our work
 
-- **The site.** Compare any served file with its copy: `curl -s https://openpqa.org/ | shasum -a 256` against `index.html` in [openpqa/openpqa.org](https://github.com/openpqa/openpqa.org).
 - **The evidence.** Each revision’s folder carries a checksum list, a signature and two independent timestamps. The commands are in the [evidence README](https://github.com/openpqa/evidence#checking-the-copies). Evidence key: Ed25519, fingerprint `SHA256:OExI6qMJF+aWjNm2dwOYMi/tx93a+NMbwWp4sIjwsss`.
 - **A statement that does not hold.** Open an issue on the repository it belongs to, or write to us. Corrections are recorded on the evidence page, and a corrected manifesto gets a new revision number.
 
